@@ -10,6 +10,10 @@ labs:
       description: Main development workspace
       type: personal
       path: .love/labs/main
+    - name: test
+      description: test lab for development work
+      type: personal
+      path: .love/labs/test
 templates:
     enabled: true
     path: .love/templates
