@@ -1,0 +1,4 @@
+# Love repository gitignore
+*.tmp
+*.log
+.DS_Store

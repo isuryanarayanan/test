@@ -1,0 +1,15 @@
+version: "1.0"
+name: my-love-project
+description: A cozy Git workspace with organized labs
+settings:
+    default_lab: main
+    auto_create_gitignore: true
+    lab_path: .love/labs
+labs:
+    - name: main
+      description: Main development workspace
+      type: personal
+      path: .love/labs/main
+templates:
+    enabled: true
+    path: .love/templates
